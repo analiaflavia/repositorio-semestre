@@ -9,7 +9,7 @@ const BANCOS = {
   'cirugia':           { title: 'Banco de Cirugía',                       file: 'banco-cirugia-bloque-qx.html' },
   'imagenes':          { title: 'Banco de Imágenes',                      file: 'banco-imagenes-bloque-qx.html' },
   'oftalmo-ortopedia': { title: 'Banco Oftalmo y Ortopedia',              file: 'banco-oftalmo-ortopedia.html' },
-    'pediatria':         { title: 'Banco de Pediatría · Completo',          file: 'banco-pediatria.html' },
+    'pediatria':         { title: 'BANCO PEDIATRIA TODO', file: 'banco-peds-todo.html' },
    'gineco-completo':   { title: 'BANCO GINECOLOGÍA COMPLETO', file: 'banco-ginecologia-completo.html' },
 }
 export default function BancoPage() {

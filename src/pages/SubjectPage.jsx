@@ -35,7 +35,7 @@ const BANCOS_POR_MATERIA = {
     { id: 'imagenes',       title: 'Banco de Imágenes',       file: 'banco-imagenes-bloque-qx.html' },
   ],
   'PEDIATRIA': [
-    { id: 'pediatria', title: 'Banco de Pediatría · Completo', file: 'banco-pediatria.html' },
+      { id: 'pediatria', title: 'BANCO PEDIATRIA TODO', file: 'banco-peds-todo.html' },
   ],
     'GINECOLOGIA': [
     { id: 'gineco-completo', title: 'BANCO GINECOLOGÍA COMPLETO', file: 'banco-ginecologia-completo.html' },
